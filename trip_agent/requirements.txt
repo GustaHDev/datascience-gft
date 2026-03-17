@@ -1,0 +1,3 @@
+<i>google-genai</i>
+<i>python-dotenv</i>
+<i>tavily-python</i>
